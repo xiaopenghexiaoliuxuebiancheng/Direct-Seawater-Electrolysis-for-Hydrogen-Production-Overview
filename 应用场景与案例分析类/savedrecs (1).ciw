@@ -1,0 +1,79 @@
+FN Clarivate Analytics Web of Science
+VR 1.0
+PT J
+AU de Almeida, JO
+   Shadman, M
+   Ramos, JD
+   Bastos, ITC
+   Silva, C
+   Chujutalli, JAH
+   Amiri, MM
+   Bergman-Fonte, C
+   Ferreira, GRL
+   Carreira, ED
+   Dias, RFD
+   Miranda, PEVD
+   Estefen, SF
+AF de Almeida, Jeferson Osmar
+   Shadman, Milad
+   Ramos, Janito dos Santos
+   Bastos, Iago Thiaro Chaves
+   Silva, Corbiniano
+   Chujutalli, John Alex Hernandez
+   Amiri, Mojtaba Maali
+   Bergman-Fonte, Clarissa
+   Ferreira, Gabriella Ramos Lacerda
+   Carreira, Edvaldo da Silva
+   Dias, Robson Francisco da Silva
+   Miranda, Paulo Emilio Valadao de
+   Estefen, Segen Farid
+TI Techno-economic analysis of hydrogen production from offshore wind: The case of Brazil
+SO ENERGY CONVERSION AND MANAGEMENT
+AB Given the need to reduce carbon emissions, research related to hydrogen production using renewable energy sources has increased in the last few years by academia and industry. Hydrogen production using offshore wind energy has shown high potential, however, there are many technological and economic challenges to production using offshore wind power. This research presents a techno-economic model to estimate and analyze the hydrogen production potential and levelized cost of hydrogen using offshore wind energy, considering technical and environmental constraints. The analysis considers two off-grid scenarios, including offshore and onshore hydrogen production using offshore wind energy. The wind turbines' power and electrolyzers' efficiency curves are used to estimate energy generation and hydrogen production, respectively. The cost model is developed based on the region characteristics and process configuration. The developed process is applied to the Brazilian coastline as a case study. The results reveal excellent hydrogen potential in regions with water depths of up to 200 m and distances of up to 200 km from the ports. A minimum value of 4.76 $/kg is found in the Northeast region for the offshore scenario. Moreover, hydrogen production in the offshore scenario is more cost-effective than the onshore scenario. Considering the visual impact constraints of 40 km of distance from the coastline, the results present a reduction of around 25% of the hydrogen potential, showing the importance of research and development for floating platforms to support the wind turbines. Additionally, the research indicates that the optimal sizing of the wind farm-electrolysis system can reduce the cost of hydrogen production. The results from the research work can contribute to design strategies and support decision-making for offshore wind-powered hydrogen projects.
+RI shadman, milad/J-6546-2019; Estefen, Segen/P-5965-2017
+OI SILVA, CORBINIANO/0000-0003-2237-6431; Chujutalli, John/0000-0003-1534-7464; Chaves Bastos, Iago/0000-0003-1518-3797; maali amiri, mojtaba/0000-0003-2038-733X; Ramos, Janito/0009-0002-9019-7443; Bergman-Fonte, Clarissa/0000-0003-3308-2500
+NR 0
+TC 0
+SN 0196-8904
+EI 1879-2227
+PD DEC 15 2024
+PY 2024
+VL 322
+AR 119109
+DI 10.1016/j.enconman.2024.119109
+EA OCT 2024
+EY 2024
+WE Science Citation Index Expanded (SCI-EXPANDED)
+UT WOS:001334666000001
+DA 2025-09-17
+ER 
+
+PT J
+AU Oni, BA
+   Sanni, SE
+   Misiani, AN
+AF Oni, Babalola Aisosa
+   Sanni, Samuel Eshorame
+   Misiani, Andrew Nyaisoti
+TI Green hydrogen production in offshore environments: A comprehensive review, current challenges, economics and future-prospects
+SO INTERNATIONAL JOURNAL OF HYDROGEN ENERGY
+AB Green hydrogen (GH) production in offshore environments refers to the use of renewable resource, particularly offshore wind, to generate hydrogen through electrolysis. This approach offers advantages such as high renewable capacity, minimal land use, and potential repurposing of existing oil and gas infrastructure. However, significant challenges include the need for durable electrolyzers, high infrastructure costs, and regulatory considerations. Offshore GH remains more expensive compared to onshore alternatives, with a levelized cost of hydrogen (LCOH) between $4 and $6 per kg for offshore GH compared to $2 to $3 per kg for onshore production. Moreover, high capital and maintenance costs, as well as hydrogen transport losses, contribute to this disparity. Nevertheless, advancements in electrolyzer technology and offshore wind energy whose global capacity surpassed 64 GW in 2023 may also have constituted some measure of reduced costs. The efficiency of GH production from electrolysis currently ranges from 60 to 70 %, with proton exchange membrane (PEM) electrolyzers offering higher operational flexibility. By 2035, the LCOH is expected to drop to $2.5-$3.5 per kg, driven by improved electrolyzer efficiency, increased offshore wind deployment, and government support. Offshore GH holds promises for decarbonizing hard-to-abate sectors, making it a crucial component of the global energy transition agenda. With continued innovation and investment, offshore GH could become a competitive and sustainable energy solution in alignment with net-zero goals.
+RI Oni, Babalola Aisosa/AAQ-7369-2020; Sanni, Samuel/I-2317-2019
+NR 0
+TC 0
+SN 0360-3199
+EI 1879-3487
+PD MAY 6 2025
+PY 2025
+VL 125
+BP 277
+EP 309
+DI 10.1016/j.ijhydene.2025.03.429
+EA APR 2025
+EY 2025
+WE Science Citation Index Expanded (SCI-EXPANDED)
+UT WOS:001482155700001
+DA 2025-09-17
+ER 
+
+EF  
